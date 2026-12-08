@@ -70,3 +70,18 @@ form:not([hidden]) ~ .dialog-call {display:none}
 .clinic-photo img {width:100%;height:auto;min-height:0;aspect-ratio:1.48;object-fit:cover;object-position:center 75%}
 .clinic-photo figcaption {padding:8px 13px;color:var(--muted);font-size:13px}
 .clinic-split .clinic-photo {align-self:center}
+
+.brand-mark {
+  display:block;
+  position:relative;
+  overflow:hidden;
+  flex:none;
+}
+.brand-mark img {
+  position:absolute;
+  top:-24%;
+  left:-41.5%;
+  width:183%;
+  max-width:none;
+  height:auto;
+}
