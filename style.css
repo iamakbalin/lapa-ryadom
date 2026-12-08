@@ -114,3 +114,27 @@ form:not([hidden]) ~ .dialog-call {display:none}
   .branch-picker[open] summary::after {transform:translateY(-28%) rotate(225deg)}
   .branch-options {top:calc(100% + 2px)}
 }
+
+@media (min-width: 700px) and (max-width: 900px) {
+  #popular-list {grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  .quick article {min-height:0;padding:16px}
+  .quick h3 {font-size:20px}
+  .quick .btn {padding-inline:10px}
+  .hero img {max-height:355px}
+}
+@media (max-width: 610px) {
+  .hero-copy {padding:20px 16px 6px}
+  .hero h1 {margin-bottom:13px}
+  .hero p {margin-bottom:17px}
+  .hero img {height:clamp(165px,48vw,220px)}
+  .hero .actions {gap:8px}
+  .hero .actions .btn {padding-inline:12px;font-size:14px}
+  .quick .section-head {flex-flow:row wrap;align-items:baseline;gap:6px 12px}
+  .quick .section-head h2 {font-size:clamp(25px,7vw,34px)}
+  #popular-list article {padding:17px 18px}
+  #popular-list p {margin-bottom:10px}
+  #popular-list .price {margin:4px 0 11px}
+}
+@media (max-width: 361px) {
+  .hero .actions .btn {padding-inline:10px}
+}
