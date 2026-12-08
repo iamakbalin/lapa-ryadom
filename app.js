@@ -1,11 +1,11 @@
 const branches = {
   mendeleeva: {
-    address: "ул. Менделеева, 21", entrance: "«Аркаим Экспо», цокольный этаж",
+    address: "ул. Менделеева, 21", phone: "+73472011777", phoneLabel: "+7 (347) 201-17-77", entrance: "«Аркаим Экспо», цокольный этаж",
     map: "https://2gis.ru/ufa/firm/70000001063267603", specialist: "Приём хирурга-ортопеда",
     specialistSummary: "Консультация по хирургии и ортопедии."
   },
   revolyutsionnaya: {
-    address: "ул. Революционная, 97", entrance: "Первый этаж",
+    address: "ул. Революционная, 97", phone: "+79509412440", phoneLabel: "+7 (950) 941-24-40", entrance: "Первый этаж",
     map: "https://2gis.ru/ufa/firm/70000001100264918", specialist: "Приём ратолога",
     specialistSummary: "Консультация специалиста по мелким домашним животным."
   }
@@ -28,11 +28,16 @@ function setBranch(key) {
   currentBranch = branches[key];
   document.querySelectorAll('[data-branch-address]').forEach(node => { node.textContent = currentBranch.address; });
   document.querySelector('#branch-entrance').textContent = currentBranch.entrance;
+  document.querySelectorAll('[data-branch-phone], [data-branch-call]').forEach(link => {
+    link.href = 'tel:' + currentBranch.phone;
+    link.setAttribute('aria-label', 'Позвонить в клинику: ' + currentBranch.address + ', ' + currentBranch.phoneLabel);
+    if (link.hasAttribute('data-branch-phone')) link.textContent = currentBranch.phoneLabel;
+  });
   document.querySelector('[data-branch-map]').href = currentBranch.map;
   document.querySelector('[data-branch-prices]').href = currentBranch.map + '/tab/prices';
   document.querySelectorAll('[data-branch]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.branch === key)));
   document.querySelector('#popular-list').innerHTML = branchServices().slice(0, 3).map(([name,,price,summary], index) =>
-    '<article><span class="icon" aria-hidden="true">' + ['+', '◉', '✚'][index] + '</span><h3>' + name + '</h3><p>' + summary + '</p><strong class="price">' + price + ' ₽</strong><button class="btn quiet" data-book="' + name + '">Записаться</button></article>'
+    '<article><span class="icon" aria-hidden="true">' + ['+', '◉', '✚'][index] + '</span><h3>' + name + '</h3><p>' + summary + '</p><strong class="price">' + price + ' ₽</strong><button class="btn quiet" data-book="' + name + '">Оставить заявку</button></article>'
   ).join('');
   filter(currentCategory);
 }
@@ -45,7 +50,7 @@ function filter(category) {
   currentCategory = category;
   document.querySelectorAll('[data-filter]').forEach(button => button.setAttribute('aria-pressed',String(button.dataset.filter === category)));
   serviceList.innerHTML = branchServices().filter(service => category === 'Все' || service[1] === category).map(([name,,price,summary]) =>
-    '<article class="service"><h3>'+name+'</h3><p>'+summary+'</p><strong class="price">'+price+' ₽</strong><button class="btn quiet" data-book="'+name+'">Записаться</button></article>'
+    '<article class="service"><div><h3>'+name+'</h3><p>'+summary+'</p></div><strong class="price">'+price+' ₽</strong><button class="btn quiet" data-book="'+name+'">Оставить заявку</button></article>'
   ).join('');
 }
 setBranch('mendeleeva');

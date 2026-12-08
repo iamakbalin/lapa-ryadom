@@ -4,32 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Евровет — ветеринарная клиника</title>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <header class="mast"><div class="wrap"><div class="mast-main">
 <a href="#" class="brand"><span class="brand-mark" aria-hidden="true">✚</span>Евровет</a>
 <div class="info">
-<details class="branch-picker"><summary><span>Филиал в Уфе</span><strong data-branch-address>ул. Менделеева, 21</strong></summary>
+<details class="branch-picker"><summary><span>Выбрать филиал</span><strong data-branch-address>ул. Менделеева, 21</strong></summary>
 <div class="branch-options">
 <button type="button" data-branch="mendeleeva" aria-pressed="true"><strong>ул. Менделеева, 21</strong><span>«Аркаим Экспо» · Круглосуточно</span></button>
 <button type="button" data-branch="revolyutsionnaya" aria-pressed="false"><strong>ул. Революционная, 97</strong><span>Круглосуточно</span></button>
 <div class="branch-closed"><strong>ул. Сун-Ят-Сена, 11</strong><span>Временно не работает</span></div>
 </div></details><div class="branch-hours"><span>Часы работы</span><strong>Круглосуточно</strong></div></div>
-<button class="btn" data-book>Записаться</button></div>
+<a class="header-phone" data-branch-phone href="tel:+73472011777" aria-label="Позвонить в филиал на улице Менделеева, 21">+7 (347) 201-17-77</a></div>
 <nav class="nav" aria-label="Разделы сайта"><a href="#services">Услуги и цены</a><a href="#team">Врачи</a><a href="#clinic">О клинике</a><a href="#contacts">Контакты</a></nav></div></header>
 <main class="wrap">
-<section class="hero"><div class="hero-copy"><p class="kicker">Ветклиника в Уфе · Круглосуточно</p><h1>Ветеринарная <br>помощь <span>рядом</span></h1><p>Приём, диагностика и хирургия в одной клинике. Объясним, что происходит, и вместе наметим план лечения.</p><div class="actions"><button class="btn" data-book>Записаться на приём</button><a class="btn quiet" href="#services">Посмотреть цены</a></div></div>
+<section class="hero"><div class="hero-copy"><h1>Круглосуточная <br><span>ветклиника в Уфе</span></h1><p>Плановый и ночной приём, диагностика и хирургия.</p><div class="actions"><a class="btn call-action" data-branch-call href="tel:+73472011777">Позвонить</a><a class="btn quiet" href="#services">Посмотреть цены</a></div></div>
 <img src="hero-retriever.webp" alt="Золотистый ретривер"></section>
 <section class="quick"><div class="section-head"><h2>Популярные услуги</h2><a class="text-link" href="#services">Все услуги</a></div><div class="grid" id="popular-list"></div></section>
 <section id="services"><div class="section-head"><h2>Услуги и цены</h2><a class="text-link" data-branch-prices href="https://2gis.ru/ufa/firm/70000001063267603/tab/prices">Полный прайс в 2ГИС</a></div><p class="price-note">Цены для филиала <strong data-branch-address>ул. Менделеева, 21</strong>. Стоимость уточняйте при записи.</p><div class="filters" aria-label="Направления"><button data-filter="Все" aria-pressed="true">Все услуги</button><button data-filter="Приём" aria-pressed="false">Приём</button><button data-filter="Диагностика" aria-pressed="false">Диагностика</button><button data-filter="Процедуры" aria-pressed="false">Процедуры</button></div><div id="service-list" class="grid"></div></section>
-<section id="clinic"><div class="section-head"><h2>О клинике</h2></div><div class="clinic-split"><img src="clinic-visit.webp" alt="Ветеринар осматривает собаку" loading="lazy"><div><h3>Осмотр, диагностика и лечение в одной клинике</h3><p>На приёме можно обсудить симптомы, пройти осмотр и получить рекомендации по уходу за питомцем. Если нужны анализы или УЗИ, врач объяснит, как подготовиться.</p><button class="btn" data-book>Записаться на приём</button></div></div></section>
+<section id="clinic"><div class="section-head"><h2>О клинике</h2></div><div class="clinic-split"><figure class="clinic-photo"><img src="evrovet-reception.webp" alt="Ресепшен «Евровета» с жёлтым диваном и вывеской" loading="lazy"><figcaption>Ресепшен «Евровета» · Фото из 2ГИС</figcaption></figure><div><h3>Осмотр, диагностика и лечение в одной клинике</h3><p>На приёме можно обсудить симптомы, пройти осмотр и получить рекомендации по уходу за питомцем. Если нужны анализы или УЗИ, врач объяснит, как подготовиться.</p><button class="btn" data-book>Оставить заявку</button></div></div></section>
 <section id="team"><div class="section-head"><h2>Наши врачи</h2></div><div class="grid">
-<article class="doctor"><img src="doctor-morozova.webp" alt="" loading="lazy"><div><h3>Вилназ Ибатуллин</h3><p>Ветеринарный хирург</p><button class="btn quiet" data-book="Вилназ Ибатуллин">Записаться</button></div></article>
-<article class="doctor"><img src="doctor-sokolova.webp" alt="" loading="lazy"><div><h3>Анна Морозова</h3><p>Ветеринарный терапевт</p><button class="btn quiet" data-book="Анна Морозова">Записаться</button></div></article>
-<article class="doctor"><img src="doctor-surgeon.webp" alt="" loading="lazy"><div><h3>Елена Соколова</h3><p>Врач УЗ-диагностики</p><button class="btn quiet" data-book="Елена Соколова">Записаться</button></div></article>
+<article class="doctor"><img src="doctor-morozova.webp" alt="" loading="lazy"><div><h3>Вилназ Ибатуллин</h3><p>Ветеринарный хирург</p><button class="btn quiet" data-book="Вилназ Ибатуллин">Оставить заявку</button></div></article>
+<article class="doctor"><img src="doctor-sokolova.webp" alt="" loading="lazy"><div><h3>Анна Морозова</h3><p>Ветеринарный терапевт</p><button class="btn quiet" data-book="Анна Морозова">Оставить заявку</button></div></article>
+<article class="doctor"><img src="doctor-surgeon.webp" alt="" loading="lazy"><div><h3>Елена Соколова</h3><p>Врач УЗ-диагностики</p><button class="btn quiet" data-book="Елена Соколова">Оставить заявку</button></div></article>
 </div></section>
-<section id="contacts" class="bottom"><div><h2>Как нас найти</h2><p>Уфа, <span data-branch-address>ул. Менделеева, 21</span><br><span id="branch-entrance">«Аркаим Экспо», цокольный этаж</span><br>Круглосуточно</p></div><div class="actions"><a class="btn quiet" data-branch-map href="https://2gis.ru/ufa/firm/70000001063267603">Открыть в 2ГИС</a><button class="btn quiet" data-book>Записаться на приём</button></div></section>
+<section id="contacts" class="bottom"><div><h2>Как нас найти</h2><p>Уфа, <span data-branch-address>ул. Менделеева, 21</span><br><span id="branch-entrance">«Аркаим Экспо», цокольный этаж</span><br>Круглосуточно</p></div><div class="actions"><a class="btn quiet" data-branch-map href="https://2gis.ru/ufa/firm/70000001063267603">Открыть в 2ГИС</a><a class="btn" data-branch-call href="tel:+73472011777">Позвонить</a><button class="btn quiet" data-book>Оставить заявку</button></div></section>
 </main><footer class="wrap foot"><strong>Евровет</strong><small>Дизайн-концепт сайта. Часть профилей врачей приведена для примера. Форма записи демонстрационная.</small></footer>
-<dialog id="booking" aria-labelledby="modal-title"><button class="close" type="button" aria-label="Закрыть">×</button><h2 id="modal-title">Запись на приём</h2><p id="chosen" hidden></p><p>Филиал: <strong data-branch-address>ул. Менделеева, 21</strong></p><form><p>Демо-форма. Используйте вымышленные данные.</p><label>Имя<input name="name" required></label><label>Телефон<input name="phone" type="tel" required minlength="10"></label><button class="btn" type="submit">Проверить отправку</button></form><p id="done" hidden tabindex="-1">Демо-заявка заполнена. Данные не отправлены.</p></dialog>
-<script defer src="app.js?v=3"></script></body></html>
+<dialog id="booking" aria-labelledby="modal-title"><button class="close" type="button" aria-label="Закрыть">×</button><h2 id="modal-title">Оставить заявку</h2><p id="chosen" hidden></p><p>Филиал: <strong data-branch-address>ул. Менделеева, 21</strong></p><form><p>Тестовая форма. Для записи на приём позвоните в клинику.</p><label>Имя<input name="name" autocomplete="off" required></label><label>Телефон<input name="phone" type="tel" autocomplete="off" required minlength="10" inputmode="tel"></label><button class="btn" type="submit">Проверить демо-заявку</button></form><p id="done" hidden tabindex="-1">Проверка завершена. Для записи позвоните в клинику.</p><a class="btn dialog-call" data-branch-call href="tel:+73472011777">Позвонить в клинику</a></dialog>
+<script defer src="app.js?v=4"></script></body></html>
