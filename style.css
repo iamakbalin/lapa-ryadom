@@ -27,3 +27,18 @@ body{background:#fff;font-family:Arial,"Segoe UI",sans-serif}
 .hero .btn:not(.quiet) {background:#292720;color:white}
 .hero .btn:not(.quiet):hover {background:#453c29}
 .quick article:first-child .icon {background:var(--accent);color:var(--ink)}
+
+.branch-picker{position:relative;z-index:3}
+.branch-picker summary{list-style:none;cursor:pointer;position:relative;padding:4px 24px 4px 0}
+.branch-picker summary::-webkit-details-marker{display:none}
+.branch-picker summary::after{content:"";position:absolute;right:4px;top:50%;width:7px;height:7px;border:solid var(--ink);border-width:0 2px 2px 0;transform:translateY(-65%) rotate(45deg)}
+.branch-options{position:absolute;top:calc(100% + 8px);left:0;width:min(320px,calc(100vw - 30px));border:1px solid var(--line);border-radius:14px;background:white;padding:6px;box-shadow:0 12px 32px #2b211626}
+.branch-options button,.branch-closed{display:block;width:100%;text-align:left;background:white;border:0;border-radius:9px;padding:10px 12px;color:var(--ink)}
+.branch-options button:hover,.branch-options button[aria-pressed=true]{background:var(--soft)}
+.branch-closed{color:var(--muted)}
+.price-note{color:var(--muted);margin:0 0 16px}
+@media(max-width:610px){
+.mast-main{flex-wrap:wrap}
+.mast-main .info{display:flex;order:3;flex-basis:100%}
+.mast-main .branch-hours{display:none}
+}
