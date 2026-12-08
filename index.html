@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Евровет — ветеринарная клиника</title>
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <header class="mast"><div class="wrap"><div class="mast-main">
@@ -20,7 +20,7 @@
 <nav class="nav" aria-label="Разделы сайта"><a href="#services">Услуги и цены</a><a href="#team">Врачи</a><a href="#clinic">О клинике</a><a href="#contacts">Контакты</a></nav></div></header>
 <main class="wrap">
 <section class="hero"><div class="hero-copy"><h1>Круглосуточная <br><span>ветклиника в Уфе</span></h1><p>Плановый и ночной приём, диагностика и хирургия.</p><div class="actions"><a class="btn call-action" data-branch-call href="tel:+73472011777">Позвонить</a><a class="btn quiet" href="#services">Посмотреть цены</a></div></div>
-<img src="hero-retriever.webp" alt="Золотистый ретривер"></section>
+<div class="hero-dog"><img src="hero-retriever.webp" alt="Золотистый ретривер"><canvas aria-hidden="true" hidden></canvas></div></section>
 <section class="quick"><div class="section-head"><h2>Популярные услуги</h2><a class="text-link" href="#services">Все услуги</a></div><div class="grid" id="popular-list"></div></section>
 <section id="services"><div class="section-head"><h2>Услуги и цены</h2><a class="text-link" data-branch-prices href="https://2gis.ru/ufa/firm/70000001063267603/tab/prices">Полный прайс в 2ГИС</a></div><p class="price-note">Цены для филиала <strong data-branch-address>ул. Менделеева, 21</strong>. Стоимость уточняйте при записи.</p><div class="filters" aria-label="Направления"><button data-filter="Все" aria-pressed="true">Все услуги</button><button data-filter="Приём" aria-pressed="false">Приём</button><button data-filter="Диагностика" aria-pressed="false">Диагностика</button><button data-filter="Процедуры" aria-pressed="false">Процедуры</button></div><div id="service-list" class="grid"></div></section>
 <section id="clinic"><div class="section-head"><h2>О клинике</h2></div><div class="clinic-split"><figure class="clinic-photo"><img src="evrovet-reception.webp" alt="Ресепшен «Евровета» с жёлтым диваном и вывеской" loading="lazy"><figcaption>Ресепшен «Евровета» · Фото из 2ГИС</figcaption></figure><div><h3>Осмотр, диагностика и лечение в одной клинике</h3><p>На приёме можно обсудить симптомы, пройти осмотр и получить рекомендации по уходу за питомцем. Если нужны анализы или УЗИ, врач объяснит, как подготовиться.</p><button class="btn" data-book>Оставить заявку</button></div></div></section>
@@ -32,4 +32,4 @@
 <section id="contacts" class="bottom"><div><h2>Как нас найти</h2><p>Уфа, <span data-branch-address>ул. Менделеева, 21</span><br><span id="branch-entrance">«Аркаим Экспо», цокольный этаж</span><br>Круглосуточно</p></div><div class="actions"><a class="btn quiet" data-branch-map href="https://2gis.ru/ufa/firm/70000001063267603">Открыть в 2ГИС</a><a class="btn" data-branch-call href="tel:+73472011777">Позвонить</a><button class="btn quiet" data-book>Оставить заявку</button></div></section>
 </main><footer class="wrap foot"><strong>Евровет</strong><small>Дизайн-концепт сайта. Часть профилей врачей приведена для примера. Форма записи демонстрационная.</small></footer>
 <dialog id="booking" aria-labelledby="modal-title"><button class="close" type="button" aria-label="Закрыть">×</button><h2 id="modal-title">Оставить заявку</h2><p id="chosen" hidden></p><p>Филиал: <strong data-branch-address>ул. Менделеева, 21</strong></p><form><p>Тестовая форма. Для записи на приём позвоните в клинику.</p><label>Имя<input name="name" autocomplete="off" required></label><label>Телефон<input name="phone" type="tel" autocomplete="off" required minlength="10" inputmode="tel"></label><button class="btn" type="submit">Проверить демо-заявку</button></form><p id="done" hidden tabindex="-1">Проверка завершена. Для записи позвоните в клинику.</p><a class="btn dialog-call" data-branch-call href="tel:+73472011777">Позвонить в клинику</a></dialog>
-<script defer src="app.js?v=4"></script></body></html>
+<script defer src="app.js?v=4"></script><script defer src="hero-dog.js"></script></body></html>

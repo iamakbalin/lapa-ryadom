@@ -143,3 +143,33 @@ form:not([hidden]) ~ .dialog-call {display:none}
 @media (max-width: 361px) {
   .hero .actions .btn {padding-inline:10px}
 }
+
+.hero-dog {
+  position:relative;
+  align-self:end;
+  min-width:0;
+  height:clamp(420px,36vw,490px);
+}
+.hero .hero-dog img {
+  width:100%;
+  height:100%;
+  min-height:0;
+  max-height:none;
+}
+.hero-dog canvas {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+}
+.hero-dog[data-animated] img {opacity:0}
+@media (min-width: 611px) and (max-width: 699px) {
+  .hero-dog {height:395px}
+}
+@media (min-width: 700px) and (max-width: 900px) {
+  .hero-dog {height:355px}
+}
+@media (max-width: 610px) {
+  .hero-dog {height:clamp(165px,48vw,220px)}
+}
